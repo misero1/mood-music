@@ -1,0 +1,9 @@
+# build output
+out/
+dist/
+*.o
+*.obj
+*.res
+*.pdb
+*.exe
+*.tar.gz

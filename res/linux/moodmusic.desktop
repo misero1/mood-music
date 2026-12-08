@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Mood Music
+GenericName=Background music generator
+Comment=Live, never-repeating music for studying and work
+Exec=moodmusic
+Icon=moodmusic
+Terminal=false
+Categories=AudioVideo;Audio;Player;Utility;
+Keywords=music;focus;study;lofi;ambient;pomodoro;timer;
+StartupWMClass=moodmusic
